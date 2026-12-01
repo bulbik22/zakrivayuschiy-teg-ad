@@ -1,1 +1,18 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root{
+    --decorFont: "PressStart2P", Arial;
+    --mainFont: "Inter", Arial;
+    --title-weight: 785px;
+    --crardTitleWeight: 785;
+    --cardDescWeight:400px;
+    --bgGrad: repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0, #e7e7e7 0.01%, #1a1a1a 100%);
+    --blockWidth: clamp(375px, 42vw + 180px, 700px);
+    --labelStrokeColor: #fff;
+    --accentColor: #000;
+    --buttonTextColor: #fff;
+    --buttonBgColor: #fff;
+    --contour-color: black;
+    --animation-fill-color: red;
+}
